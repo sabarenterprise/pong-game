@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(135deg, #a2c7d6, #559db6, #1ee16c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#pingPongCanvas{
+    border: 2px solid rgb(216, 216, 226);
+    border-radius: 20px;
+    box-shadow: 7px 7px 7px rgb(82, 82, 112);
+    /* Menambahkan lapisan putih transparan di atas gambar */
+    background: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), 
+                url(sports-tools.jpg) no-repeat center center;
+    background-size: cover;
+}
+
+.score-player{
+    position: absolute;
+    top: 30px;
+    font-size: 20px;
+    color: aliceblue;
+    text-shadow: 2px 2px 15px cyan;
+    font-weight: 800;
+}
+
+.mesgInfo{
+    position: absolute;
+    bottom: 40px;
+}
+
+.mesgInfo p{
+    font-size: 18px;
+    color: aliceblue;
+}
